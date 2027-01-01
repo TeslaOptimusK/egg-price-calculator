@@ -1,16 +1,16 @@
 {
-  "asOf": "2026-12-31",
-  "source": "KAMIS 소매 자동갱신 (2026-12-31, GitHub Actions)",
+  "asOf": "2027-01-01",
+  "source": "KAMIS 소매 자동갱신 (2027-01-01, GitHub Actions)",
   "packCount": 30,
   "note": "GitHub Actions에서 하루 1회 KAMIS를 조회해 갱신했습니다. 샘플 2건. 공식 공시·지역·단위와 다를 수 있습니다. 미수집 호수(so,jung,dae,wang)는 관측 호수 대비 기본 비중으로 보간.",
   "packPrice": {
-    "so": 8542,
-    "jung": 9692,
-    "dae": 10842,
-    "teuk": 12156,
-    "wang": 13470
+    "so": 8458,
+    "jung": 9596,
+    "dae": 10735,
+    "teuk": 12036,
+    "wang": 13337
   },
-  "updatedAt": "2026-12-31T01:27:29.120Z",
+  "updatedAt": "2027-01-01T01:45:13.433Z",
   "autoUpdate": {
     "mode": "kamis",
     "timezone": "Asia/Seoul",
@@ -29,11 +29,11 @@
     "product": "특란 30구",
     "unit": "30개",
     "grade": "일반란",
-    "asOf": "2026-12-31",
+    "asOf": "2027-01-01",
     "source": "축산물품질평가원 축산유통정보 / KAMIS",
     "regions": {
       "전국": {
-        "latest": 12156,
+        "latest": 12036,
         "series": [
           {
             "date": "2026-07-25",
